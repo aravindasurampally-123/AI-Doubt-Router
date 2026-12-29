@@ -1,0 +1,91 @@
+question,topic
+"What is the difference between a list and a tuple in Python?",Python Basics
+"How do I define a function with default parameters in Python?",Python Basics
+"What is the purpose of indentation instead of curly braces?",Python Basics
+"Explain Python dictionaries and how key-value lookup works.",Python Basics
+"How does exception handling work with try, except, and finally?",Python Basics
+"What is list comprehension and when should I use it?",Python Basics
+"What is the difference between == and is operators?",Python Basics
+"Why are strings immutable in Python?",Python Basics
+"How do I read and write text files safely using the with statement?",Python Basics
+"What is the difference between *args and **kwargs in a function signature?",Python Basics
+"Explain how lambda expressions differ from regular def functions.",Python Basics
+"How can I remove duplicate elements from a Python list using a set?",Python Basics
+"What does the self parameter represent inside a class method?",Python Basics
+"How do break, continue, and pass statements behave inside loops?",Python Basics
+"What is string slicing and what does text[::-1] do?",Python Basics
+"How do I convert user input from a string to an integer or float?",Python Basics
+"Explain the difference between a shallow copy and a deep copy.",Python Basics
+"What is the purpose of the __init__ constructor in Python classes?",Python Basics
+"How does the enumerate function help when looping through a sequence?",Python Basics
+"What is the difference between local scope and global scope variables?",Python Basics
+"How do I install third-party packages with pip in a virtual environment?",Python Basics
+"What are Python f-strings and how do I format decimal numbers with them?",Python Basics
+"How does the zip function combine multiple iterables together?",Python Basics
+"What causes a KeyError vs an IndexError in Python programs?",Python Basics
+"How do I create a module and import only specific functions from it?",Python Basics
+"Explain the difference between return and print inside a function.",Python Basics
+"What is a generator function and how does the yield keyword work?",Python Basics
+"How do mutable default arguments cause bugs in Python?",Python Basics
+"What does the range function generate and why is the stop value excluded?",Python Basics
+"How do I sort a list of numbers in descending order using built-in Python methods?",Python Basics
+"How does binary search work on a sorted array?",DSA
+"Explain the merge sort algorithm and its divide-and-conquer approach.",DSA
+"What is a linked list and how does it differ from a contiguous array?",DSA
+"How do stacks and queues differ in terms of LIFO and FIFO behavior?",DSA
+"Find the time complexity of bubble sort in the best and worst cases.",DSA
+"How does recursion work in binary tree traversal?",DSA
+"What is a hash table and how are hash collisions resolved?",DSA
+"Explain the difference between breadth-first search and depth-first search on a graph.",DSA
+"How do you detect a cycle in a singly linked list using fast and slow pointers?",DSA
+"What is a binary search tree and how do search and deletion work?",DSA
+"Explain quick sort partitioning and why worst-case performance can degrade.",DSA
+"What is dynamic programming and how do memoization and tabulation compare?",DSA
+"How does Dijkstra's algorithm find shortest paths in a weighted graph?",DSA
+"What is the difference between greedy algorithms and dynamic programming?",DSA
+"How does a min-heap support priority queue operations efficiently?",DSA
+"Explain inorder, preorder, and postorder traversal orders for a tree.",DSA
+"What is Big-O notation and how do we compare O(n log n) with O(n^2)?",DSA
+"How do you reverse a singly linked list iteratively with constant extra space?",DSA
+"When should I use the sliding window technique on a subarray problem?",DSA
+"Explain the two-pointer technique for finding a pair with a target sum.",DSA
+"What is a trie data structure and why is it useful for prefix lookup?",DSA
+"How do Kruskal's and Prim's algorithms build a minimum spanning tree?",DSA
+"What is topological sorting and on which graphs is it defined?",DSA
+"Explain the difference between insertion sort and selection sort.",DSA
+"What is a circular queue and what problem does it solve?",DSA
+"How does backtracking solve the N-Queens constraint problem?",DSA
+"What is the space complexity of recursive depth-first search on a skewed tree?",DSA
+"Explain amortized time complexity using dynamic array resizing.",DSA
+"How does a double-ended queue deque support push and pop on both ends?",DSA
+"Compare linear search and binary search in terms of prerequisites and runtime.",DSA
+"A train travels 120 km in 2 hours. Find its speed.",Aptitude
+"Calculate the simple interest on a principal of 5000 at 8% per annum for 3 years.",Aptitude
+"Find the next number in the series 2, 6, 12, 20, 30.",Aptitude
+"A jacket originally priced at 2000 is discounted by 15%. What is the selling price?",Aptitude
+"What is the probability of getting a head when tossing a fair coin?",Aptitude
+"Calculate the average of five numbers: 12, 18, 24, 30, and 36.",Aptitude
+"If A can finish a job in 12 days and B in 18 days, how long do they take together?",Aptitude
+"Find the compound interest on 10000 at 10% annually compounded for 2 years.",Aptitude
+"A shopkeeper buys an item for 400 and sells it for 500. What is the profit percentage?",Aptitude
+"Two dice are rolled simultaneously. What is the probability that the sum is 7?",Aptitude
+"In how many ways can 5 distinct books be arranged on a shelf?",Aptitude
+"The ratio of boys to girls in a class of 45 students is 4:5. How many girls are there?",Aptitude
+"A boat goes 15 km upstream in 3 hours and 21 km downstream in 3 hours. Find the stream speed.",Aptitude
+"If a number is increased by 20% and then decreased by 20%, what is the net change?",Aptitude
+"A father is three times as old as his son. After 10 years he will be twice as old. Find their ages.",Aptitude
+"Find the LCM and HCF of 24 and 36.",Aptitude
+"How many diagonals does a regular hexagon have?",Aptitude
+"A pipe fills a tank in 6 hours and another empties it in 12 hours. How long to fill it together?",Aptitude
+"In a code language, if CAT is written as DBU, how is DOG written?",Aptitude
+"What angle is formed between the hour and minute hands of a clock at 3:30?",Aptitude
+"If 15 workers build a wall in 10 days, how many days will 25 workers take?",Aptitude
+"A card is drawn at random from a standard 52-card deck. Find the probability of a queen.",Aptitude
+"Mix 2 liters of a 30% milk solution with 3 liters of a 50% solution. What is the final concentration?",Aptitude
+"If today is Wednesday, what day of the week will it be after 100 days?",Aptitude
+"A car covers half a distance at 40 km/h and the other half at 60 km/h. Find the average speed.",Aptitude
+"Pointing to a photograph, Maya says he is the son of her father's only daughter. Who is he?",Aptitude
+"How many 3-digit numbers are divisible by 7?",Aptitude
+"Two partners invest 4000 and 6000 for a year. How should a profit of 5000 be split?",Aptitude
+"In how many ways can a committee of 3 be chosen from 7 candidates?",Aptitude
+"Find the missing term in the sequence 3, 9, 27, ?, 243.",Aptitude
